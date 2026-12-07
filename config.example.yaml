@@ -1,0 +1,9 @@
+# Example configuration for jsonl-timestamp-offset-auditor
+timestamp_field: timestamp
+expected_offset_minutes: 480  # example value only, not a recommendation
+tolerance_seconds: 60        # example value only, not a recommendation
+anchors_file: anchors.example.json
+
+# Example anchors (synthetic)
+# The anchors file maps event identifiers to known‑correct timestamps.
+# See anchors.example.json for the full structure.
